@@ -8,7 +8,7 @@
     "userInterfaceStyle": "dark",
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.ilai.lifelonglogbook"
+      "bundleIdentifier": "com.ialoni66.lifelonglogbook"
     },
     "android": {
       "adaptiveIcon": {

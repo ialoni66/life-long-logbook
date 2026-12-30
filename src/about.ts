@@ -1,7 +1,7 @@
 // The "about the maker" text shown on the install page. Fill this in and it appears there;
 // leave `bio` empty and the section stays hidden.
 export const ABOUT = {
-  name: "", // e.g. "Ilai"
+  name: "", // e.g. "Alex"
   bio: "", // a short paragraph about you
 };
 
